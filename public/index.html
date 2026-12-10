@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <title>XAUUSD Economic Calendar & Quant Direction Monitor</title>
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="icon.png">
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600;700&family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Sound Audio Unlock Banner -->
+  <div id="audioUnlockBanner" class="audio-banner hidden">
+    <span>🔊 คลิกที่นี่เพื่อเปิดใช้งานระบบเสียงแจ้งเตือนอัตโนมัติ (Sound Alert Enabled)</span>
+    <button id="btnEnableAudio" class="btn btn-sm btn-accent">เปิดเสียง (Enable Sound)</button>
+  </div>
+
+  <!-- Header Navigation -->
+  <header class="app-header">
+    <div class="header-left">
+      <div class="brand-badge">
+        <span class="gold-icon">⚜</span>
+        <div class="brand-text">
+          <h1>GOLD PULSE <span class="accent-text">AI</span></h1>
+          <p class="subtitle">USD High-Impact Calendar & XAUUSD Directional Engine</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Live Clocks -->
+    <div class="header-center">
+      <div class="clock-card bangkok-time">
+        <div class="clock-label">
+          <span class="flag-dot th-dot"></span>
+          <span>เวลาไทย (Asia/Bangkok)</span>
+        </div>
+        <div id="clockBangkok" class="clock-digits">--:--:--</div>
+        <div id="dateBangkok" class="clock-sub">Loading...</div>
+      </div>
+      <div class="clock-card utc-time">
+        <div class="clock-label">
+          <span class="flag-dot utc-dot"></span>
+          <span>เวลาสากล (UTC)</span>
+        </div>
+        <div id="clockUTC" class="clock-digits">--:--:--</div>
+        <div id="dateUTC" class="clock-sub">Loading...</div>
+      </div>
+    </div>
+
+    <!-- Controls -->
+    <div class="header-right">
+      <div class="connection-status" id="connectionStatus">
+        <span class="status-indicator live"></span>
+        <span class="status-label">SSE Live</span>
+      </div>
+      <button id="btnToggleTheme" class="btn btn-icon" title="สลับโหมด มืด/สว่าง">
+        <span id="themeIcon">🌙</span>
+        <span id="themeLabel">มืด</span>
+      </button>
+      <button id="btnToggleSound" class="btn btn-icon" title="เปิด/ปิด เสียงเตือน">
+        <span id="soundIcon">🔊</span>
+        <span id="soundLabel">เสียงเปิด</span>
+      </button>
+      <button id="btnTestSound" class="btn btn-outline btn-sm" title="ทดสอบเสียงระบบ">
+        🎵 ทดสอบเสียง
+      </button>
+      <button id="btnRefreshData" class="btn btn-secondary btn-sm" title="ดึงข้อมูลใหม่ทันที">
+        🔄 รีเฟรช
+      </button>
+      <a href="https://th.tradingview.com/chart/F1OfcVsY/?symbol=FX%3AXAUUSD" target="_blank" rel="noopener noreferrer" class="btn btn-tv-chart" title="เปิดดูกราฟ XAUUSD บน TradingView">
+        <svg class="tv-icon" viewBox="0 0 36 28" width="18" height="14" fill="currentColor">
+          <path d="M14 22H7V11h7v11zm9-16h-7v16h7V6zm9 6h-7v10h7V12z"/>
+        </svg>
+        <span>TradingView Chart</span>
+        <span class="external-arrow">↗</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Live Market Ticker Strip (XAUUSD & DXY) -->
+  <div class="market-ticker-strip">
+    <div class="ticker-container">
+      <div class="ticker-left-label">
+        <span class="live-pulse-dot"></span>
+        <span>REAL-TIME MARKET</span>
+      </div>
+      <div class="ticker-cards">
+        <!-- XAUUSD Ticker Card -->
+        <div class="ticker-card" id="tickerXauusd">
+          <div class="ticker-info">
+            <span class="ticker-name">XAU/USD (Gold)</span>
+            <span class="ticker-sub">Spot Gold / US Dollar</span>
+          </div>
+          <div class="ticker-price-group">
+            <span class="ticker-price" id="priceXauusd">--.--</span>
+            <span class="ticker-change" id="changeXauusd">--</span>
+          </div>
+        </div>
+
+        <!-- DXY Ticker Card -->
+        <div class="ticker-card" id="tickerDxy">
+          <div class="ticker-info">
+            <span class="ticker-name">DXY (US Dollar Index)</span>
+            <span class="ticker-sub">USD Currency Index</span>
+          </div>
+          <div class="ticker-price-group">
+            <span class="ticker-price" id="priceDxy">--.--</span>
+            <span class="ticker-change" id="changeDxy">--</span>
+          </div>
+        </div>
+      </div>
+      <div class="ticker-right-action">
+        <a href="https://th.tradingview.com/chart/F1OfcVsY/?symbol=FX%3AXAUUSD" target="_blank" rel="noopener noreferrer" class="ticker-tv-btn">
+          <span>📈 ดูกราฟสด FX:XAUUSD บน TradingView</span>
+          <span style="font-size:0.9rem;">↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Container -->
+  <main class="main-container">
+    
+    <!-- Hero Section: Next Major Event Countdown -->
+    <section class="hero-section">
+      <div class="next-event-card" id="nextEventCard">
+        <div class="event-meta">
+          <div class="badge-row">
+            <span class="badge badge-danger">🔴 USD HIGH IMPACT</span>
+            <span class="badge badge-soft" id="nextEventTag">NEXT UPCOMING</span>
+            <span class="badge badge-source" id="dataSourceBadge">API SOURCE</span>
+          </div>
+          <h2 id="nextEventTitle" class="next-event-title">กำลังค้นหาข่าวสำคัญถัดไป...</h2>
+          <div class="event-schedule-detail">
+            <span class="icon">📅</span>
+            <span id="nextEventTimeBangkok">--:--</span>
+            <span class="pipe">|</span>
+            <span id="nextEventRelativeTime">คำนวณเวลา...</span>
+          </div>
+          <div class="expected-benchmarks">
+            <div class="benchmark-item">
+              <span class="bm-label">Forecast คาดการณ์:</span>
+              <span class="bm-value" id="nextEventForecast">--</span>
+            </div>
+            <div class="benchmark-item">
+              <span class="bm-label">Previous ครั้งก่อน:</span>
+              <span class="bm-value" id="nextEventPrevious">--</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Countdown Display -->
+        <div class="countdown-container">
+          <div class="countdown-title">นับถอยหลังสู่การประกาศตัวเลข</div>
+          <div class="countdown-grid" id="countdownGrid">
+            <div class="countdown-box">
+              <span class="cd-num" id="cdDays">00</span>
+              <span class="cd-unit">วัน</span>
+            </div>
+            <div class="countdown-separator">:</div>
+            <div class="countdown-box">
+              <span class="cd-num" id="cdHours">00</span>
+              <span class="cd-unit">ชั่วโมง</span>
+            </div>
+            <div class="countdown-separator">:</div>
+            <div class="countdown-box">
+              <span class="cd-num" id="cdMinutes">00</span>
+              <span class="cd-unit">นาที</span>
+            </div>
+            <div class="countdown-separator">:</div>
+            <div class="countdown-box countdown-accent">
+              <span class="cd-num" id="cdSeconds">00</span>
+              <span class="cd-unit">วินาที</span>
+            </div>
+          </div>
+          <div class="countdown-notice" id="cdNotice">เตรียมพร้อมจัดการความเสี่ยงและ Stop Loss</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Simulation & Live Testing Toolbar -->
+    <section class="sim-toolbar-section">
+      <div class="sim-card">
+        <div class="sim-header">
+          <div class="sim-title">
+            <span class="sim-icon">⚡</span>
+            <span>ศูนย์จำลองเหตุการณ์ข่าว (Interactive Simulator for Rule Engine & Alerts)</span>
+          </div>
+          <div class="sim-desc">
+            คลิกเพื่อทดสอบกลไกวิเคราะห์ทิศทางทองคำ (XAUUSD) และระบบเสียงแจ้งเตือนได้ทันที
+          </div>
+        </div>
+        <div class="sim-actions">
+          <button class="btn btn-sim btn-sim-sell" id="btnSimNfpBeat" title="NFP สูงกว่าคาด -> USD แข็ง -> ทองลง">
+            <span class="sim-btn-icon">📉</span>
+            <div class="sim-btn-text">
+              <strong>Simulate: NFP Beat (+260K)</strong>
+              <small>USD แข็งค่า ➔ XAUUSD SELL</small>
+            </div>
+          </button>
+
+          <button class="btn btn-sim btn-sim-buy" id="btnSimCpiMiss" title="CPI ต่ำกว่าคาด -> USD อ่อน -> ทองขึ้น">
+            <span class="sim-btn-icon">📈</span>
+            <div class="sim-btn-text">
+              <strong>Simulate: CPI Miss (0.0%)</strong>
+              <small>USD อ่อนค่า ➔ XAUUSD BUY</small>
+            </div>
+          </button>
+
+          <button class="btn btn-sim btn-sim-mixed" id="btnSimMixed" title="NFP แข็ง แต่งานว่างสูงขึ้น -> ขัดแย้งกัน">
+            <span class="sim-btn-icon">⚠️</span>
+            <div class="sim-btn-text">
+              <strong>Simulate: Mixed Data Conflict</strong>
+              <small>NFP Beat + Unemployment สูง ➔ MIXED / WAIT</small>
+            </div>
+          </button>
+
+          <button class="btn btn-sim btn-sim-reset" id="btnSimReset">
+            <span class="sim-btn-icon">🔄</span>
+            <div class="sim-btn-text">
+              <strong>Reset Baseline</strong>
+              <small>ล้างการจำลองกลับสู่สถานะเดิม</small>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Summary Stats Bar -->
+    <section class="stats-overview">
+      <div class="stat-box">
+        <span class="stat-title">ข่าว USD High Impact ทั้งหมด</span>
+        <span class="stat-number" id="statTotalEvents">0</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-title">รอประกาศ (Pending)</span>
+        <span class="stat-number color-pending" id="statPendingEvents">0</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-title">ประกาศผลแล้ว (Released)</span>
+        <span class="stat-number color-released" id="statReleasedEvents">0</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-title">สัญญาณ XAUUSD BUY ล่าสุด</span>
+        <span class="stat-number color-buy" id="statBuyCount">0</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-title">สัญญาณ XAUUSD SELL ล่าสุด</span>
+        <span class="stat-number color-sell" id="statSellCount">0</span>
+      </div>
+    </section>
+
+    <!-- Recent Signal Log Section -->
+    <section class="signal-log-section" style="margin-bottom: 24px;">
+      <div class="signal-log-card" style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 12px; padding: 16px 20px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+          <h4 style="margin: 0; font-size: 0.95rem; display: flex; align-items: center; gap: 8px;">
+            <span>📋</span> ประวัติสัญญาณเตือนล่าสุด (Live Signal Log & Alerts)
+          </h4>
+          <button id="btnClearSignalLog" class="btn btn-sm btn-outline" style="font-size: 0.7rem; padding: 2px 8px;">ล้างประวัติ</button>
+        </div>
+        <div id="signalLogContainer" style="max-height: 120px; overflow-y: auto; display: flex; flex-direction: column; gap: 6px; font-family: 'JetBrains Mono', monospace; font-size: 0.78rem;">
+          <div style="color: var(--text-muted); text-align: center; padding: 10px;">ยังไม่มีสัญญาณเตือนในเซสชันนี้ (ระบบจะบันทึกอัตโนมัติเมื่อข่าวประกาศผลจริง)</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Table Section: Economic Calendar & Decision Analysis -->
+    <section class="table-section">
+      <div class="table-header-bar">
+        <div class="table-title">
+          <h3>ตารางข่าวเศรษฐกิจ USD & วิเคราะห์ทิศทางทองคำ (XAUUSD)</h3>
+          <p>ประมวลผลเปรียบเทียบ Actual vs Forecast พร้อมจัดการข่าวกลับทิศทาง (Inverse Indicators) และ Mixed Data</p>
+        </div>
+        <div class="filter-controls-group" style="display:flex; flex-wrap:wrap; gap:14px; align-items:center;">
+          <div class="filter-item" style="display:flex; align-items:center;">
+            <span style="font-size:0.75rem; color:var(--text-muted); margin-right:6px;">ช่วงเวลา:</span>
+            <div class="table-filter-tabs" id="quickRangeTabs">
+              <button class="tab-btn range-tab" data-range="last_week" title="สัปดาห์ที่แล้ว (จันทร์ - อาทิตย์)">อาทิตย์ที่แล้ว</button>
+              <button class="tab-btn range-tab" data-range="yesterday" title="เมื่อวานนี้">เมื่อวาน</button>
+              <button class="tab-btn range-tab" data-range="today" title="วันนี้">วันนี้</button>
+              <button class="tab-btn range-tab" data-range="this_week" title="สัปดาห์นี้ (จันทร์ - อาทิตย์)">อาทิตย์นี้</button>
+              <button class="tab-btn range-tab" data-range="next_week" title="สัปดาห์หน้า (จันทร์ - อาทิตย์ ถัดไป)">อาทิตย์หน้า</button>
+            </div>
+          </div>
+          <div class="filter-item" style="display:flex; align-items:center;">
+            <span style="font-size:0.75rem; color:var(--text-muted); margin-right:6px;">กำหนดเอง:</span>
+            <div style="display:flex; align-items:center; gap:6px;">
+              <input type="date" id="filterFromDate" class="tab-btn" style="padding:4px 8px; font-size:0.75rem; background:var(--bg-card); color:var(--text-main); border:1px solid var(--border-color); border-radius:6px; cursor:pointer;" />
+              <span style="font-size:0.75rem; color:var(--text-muted);">-</span>
+              <input type="date" id="filterToDate" class="tab-btn" style="padding:4px 8px; font-size:0.75rem; background:var(--bg-card); color:var(--text-main); border:1px solid var(--border-color); border-radius:6px; cursor:pointer;" />
+              <button id="btnApplyDateRange" class="tab-btn active" style="padding:4px 10px; font-size:0.75rem; border-radius:6px;">ค้นหา</button>
+              <button id="btnResetDateRange" class="tab-btn" style="padding:4px 10px; font-size:0.75rem; border-radius:6px;" title="รีเซ็ตกลับเป็น 7 วันย้อนหลัง - 7 วันข้างหน้า">รีเซ็ต</button>
+            </div>
+          </div>
+          <div class="filter-item" style="display:flex; align-items:center;">
+            <span style="font-size:0.75rem; color:var(--text-muted); margin-right:6px;">ระดับข่าว:</span>
+            <div class="table-filter-tabs" id="impactFilterTabs">
+              <button class="tab-btn active impact-tab" data-impact="high_medium" title="แสดงข่าวแฟ้มแดงและส้ม">🔴+🟠 แฟ้มแดง+ส้ม</button>
+              <button class="tab-btn impact-tab" data-impact="high" title="แสดงเฉพาะข่าวแฟ้มแดง">🔴 แฟ้มแดงล้วน</button>
+              <button class="tab-btn impact-tab" data-impact="all" title="แสดงข่าวทุกระดับ">⚪ ทุกระดับ</button>
+            </div>
+          </div>
+          <div class="filter-item" style="display:flex; align-items:center;">
+            <span style="font-size:0.75rem; color:var(--text-muted); margin-right:6px;">สถานะ:</span>
+            <div class="table-filter-tabs">
+              <button class="tab-btn active status-tab" data-filter="all">ทั้งหมด</button>
+              <button class="tab-btn status-tab" data-filter="pending">รอประกาศ</button>
+              <button class="tab-btn status-tab" data-filter="released">ประกาศแล้ว</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="table-responsive">
+        <table class="data-table" id="calendarTable">
+          <thead>
+            <tr>
+              <th width="14%">วัน-เวลา (ไทย GMT+7)</th>
+              <th width="8%">สกุล/ผลกระทบ</th>
+              <th width="24%">ชื่อเหตุการณ์ (Event Title)</th>
+              <th width="9%">Previous</th>
+              <th width="9%">Forecast</th>
+              <th width="11%">Actual (ประกาศจริง)</th>
+              <th width="15%">ทิศทาง XAUUSD (Bias)</th>
+              <th width="10%">รายละเอียด</th>
+            </tr>
+          </thead>
+          <tbody id="calendarTableBody">
+            <tr>
+              <td colspan="8" class="text-center py-4">กำลังโหลดข้อมูลปฏิทินเศรษฐกิจ...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Logic Explainer Card -->
+    <section class="logic-explainer-section">
+      <div class="explainer-card">
+        <h4>🧠 Quantitative Rule Engine & XAUUSD Decision Framework</h4>
+        <div class="explainer-grid">
+          <div class="explainer-col">
+            <h5>1. ตัวชี้วัดมาตรฐาน (Standard Indicators)</h5>
+            <p>เช่น <strong>Non-Farm Payrolls, CPI, PPI, Retail Sales, GDP, PMI, Fed Funds Rate</strong></p>
+            <ul>
+              <li><span class="tag-sell">Actual > Forecast:</span> เศรษฐกิจสหรัฐฯ แข็งแกร่ง ➔ ดอลลาร์แข็ง (USD Bullish) ➔ <strong class="color-sell">XAUUSD SELL</strong></li>
+              <li><span class="tag-buy">Actual < Forecast:</span> เศรษฐกิจสหรัฐฯ ชะลอตัว ➔ ดอลลาร์อ่อน (USD Bearish) ➔ <strong class="color-buy">XAUUSD BUY</strong></li>
+            </ul>
+          </div>
+          <div class="explainer-col">
+            <h5>2. ตัวชี้วัดกลับทิศทาง (Inverse Indicators)</h5>
+            <p>เช่น <strong>Unemployment Rate, Initial Jobless Claims, Continuing Claims</strong></p>
+            <ul>
+              <li><span class="tag-buy">Actual > Forecast:</span> คนตกงาน/ยื่นขอสวัสดิการสูงขึ้น ➔ ดอลลาร์อ่อน (USD Bearish) ➔ <strong class="color-buy">XAUUSD BUY</strong></li>
+              <li><span class="tag-sell">Actual < Forecast:</span> ตลาดแรงงานตึงตัว คนตกงานน้อยลง ➔ ดอลลาร์แข็ง (USD Bullish) ➔ <strong class="color-sell">XAUUSD SELL</strong></li>
+            </ul>
+          </div>
+          <div class="explainer-col">
+            <h5>3. การจัดการข้อมูลขัดแย้ง (Mixed Data)</h5>
+            <p>กรณีมีข่าวประกาศพร้อมกันในนาทีเดียวกัน (เช่น NFP + อัตราว่างงาน เวลา 20:30 น.)</p>
+            <ul>
+              <li>หากตัวเลขหนึ่งหนุน USD แข็ง แต่อีกตัวฉุด USD ➔ ระบบจะติดป้าย <strong class="color-mixed">MIXED / CAUTION</strong></li>
+              <li>แนะนำให้ <strong>WAIT</strong> รอแท่งเทียน 15 นาทีปิดยืนยัน หรือรอตลาดดูดซับสภาพคล่อง (Liquidity Sweep) ป้องกันโดน Whipsaw</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Modal Detail Viewer -->
+  <div id="detailModal" class="modal-overlay hidden">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="modalTitle">รายละเอียดการวิเคราะห์</h3>
+        <button id="modalCloseBtn" class="btn-close">&times;</button>
+      </div>
+      <div class="modal-body" id="modalBody">
+        <!-- Content injected dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toastContainer" class="toast-container"></div>
+
+  <footer class="app-footer">
+    <p>Forex Economic Calendar Monitor for Professional Gold Traders & Quantitative Analysts &copy; 2026</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

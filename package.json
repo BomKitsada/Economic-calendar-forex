@@ -1,0 +1,28 @@
+{
+  "name": "economic-calendar-forex-xauusd",
+  "version": "1.0.0",
+  "description": "High-Impact USD Economic Calendar Monitor & XAUUSD Directional Rule Engine",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "forex",
+    "economic-calendar",
+    "xauusd",
+    "gold",
+    "trading",
+    "express"
+  ],
+  "author": "Senior Full-Stack & Quant Trader",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.9",
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

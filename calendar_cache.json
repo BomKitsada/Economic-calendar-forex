@@ -1,0 +1,1253 @@
+[
+  {
+    "title": "S&P Global Services PMI",
+    "country": "USD",
+    "date": "2026-12-03T14:45:00Z",
+    "impact": "High",
+    "actual": "53.8",
+    "forecast": "59.9",
+    "previous": "58.8"
+  },
+  {
+    "title": "S&P Global Composite PMI",
+    "country": "USD",
+    "date": "2026-12-03T14:45:00Z",
+    "impact": "Medium",
+    "actual": "53.7",
+    "forecast": "56.9",
+    "previous": "55.9"
+  },
+  {
+    "title": "ISM Non-Manufacturing PMI",
+    "country": "USD",
+    "date": "2026-12-03T15:00:00Z",
+    "impact": "High",
+    "actual": "55.8",
+    "forecast": "55.2",
+    "previous": "54.5"
+  },
+  {
+    "title": "ISM Non-Manufacturing Employment",
+    "country": "USD",
+    "date": "2026-12-03T15:00:00Z",
+    "impact": "Medium",
+    "actual": "48.9",
+    "forecast": "48.5",
+    "previous": "51.4"
+  },
+  {
+    "title": "ISM Non-Manufacturing New Orders",
+    "country": "USD",
+    "date": "2026-12-03T15:00:00Z",
+    "impact": "Low",
+    "actual": "61.9",
+    "forecast": "59.3",
+    "previous": "55.9"
+  },
+  {
+    "title": "ISM Non-Manufacturing Prices Paid",
+    "country": "USD",
+    "date": "2026-12-03T15:00:00Z",
+    "impact": "High",
+    "actual": "68.5",
+    "forecast": "69.8",
+    "previous": "73"
+  },
+  {
+    "title": "ISM Non-Manufacturing Business Activity",
+    "country": "USD",
+    "date": "2026-12-03T15:00:00Z",
+    "impact": "Low",
+    "actual": "59.4",
+    "forecast": "51.9",
+    "previous": "53.8"
+  },
+  {
+    "title": "Factory Orders m/m",
+    "country": "USD",
+    "date": "2026-12-03T15:00:00Z",
+    "impact": "Medium",
+    "actual": "1%",
+    "forecast": "0.2%",
+    "previous": "1.8%"
+  },
+  {
+    "title": "Factory Orders excl. Transportation m/m",
+    "country": "USD",
+    "date": "2026-12-03T15:00:00Z",
+    "impact": "Low",
+    "actual": "1.3%",
+    "forecast": "1.9%",
+    "previous": "1.3%"
+  },
+  {
+    "title": "Nondefense Capital Goods Shipments excl. Aircraft m/m",
+    "country": "USD",
+    "date": "2026-12-03T15:00:00Z",
+    "impact": "Low",
+    "actual": "0.6%",
+    "forecast": "0.6%",
+    "previous": "0.6%"
+  },
+  {
+    "title": "EIA Natural Gas Storage Change",
+    "country": "USD",
+    "date": "2026-12-03T15:30:00Z",
+    "impact": "Low",
+    "actual": "-24B",
+    "forecast": "-2B",
+    "previous": "-24B"
+  },
+  {
+    "title": "4-Week Bill Auction",
+    "country": "USD",
+    "date": "2026-12-03T16:30:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "8-Week Bill Auction",
+    "country": "USD",
+    "date": "2026-12-03T16:30:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "Unemployment Rate",
+    "country": "USD",
+    "date": "2026-12-04T13:30:00Z",
+    "impact": "High",
+    "actual": "4%",
+    "forecast": "4.1%",
+    "previous": "4.1%"
+  },
+  {
+    "title": "Nonfarm Payrolls",
+    "country": "USD",
+    "date": "2026-12-04T13:30:00Z",
+    "impact": "High",
+    "actual": "-6K",
+    "forecast": "37K",
+    "previous": "165K"
+  },
+  {
+    "title": "Participation Rate",
+    "country": "USD",
+    "date": "2026-12-04T13:30:00Z",
+    "impact": "Medium",
+    "actual": "61.8%",
+    "forecast": "62.1%",
+    "previous": "61.9%"
+  },
+  {
+    "title": "Average Hourly Earnings m/m",
+    "country": "USD",
+    "date": "2026-12-04T13:30:00Z",
+    "impact": "High",
+    "actual": "0.2%",
+    "forecast": "0.2%",
+    "previous": "0.4%"
+  },
+  {
+    "title": "Average Hourly Earnings y/y",
+    "country": "USD",
+    "date": "2026-12-04T13:30:00Z",
+    "impact": "Medium",
+    "actual": "3%",
+    "forecast": "3.1%",
+    "previous": "3.1%"
+  },
+  {
+    "title": "Average Weekly Hours",
+    "country": "USD",
+    "date": "2026-12-04T13:30:00Z",
+    "impact": "Low",
+    "actual": "34.4",
+    "forecast": "34.4",
+    "previous": "34.4"
+  },
+  {
+    "title": "Government Payrolls",
+    "country": "USD",
+    "date": "2026-12-04T13:30:00Z",
+    "impact": "Low",
+    "actual": "-12K",
+    "forecast": "10K",
+    "previous": "6K"
+  },
+  {
+    "title": "Private Nonfarm Payrolls",
+    "country": "USD",
+    "date": "2026-12-04T13:30:00Z",
+    "impact": "Medium",
+    "actual": "6K",
+    "forecast": "82K",
+    "previous": "159K"
+  },
+  {
+    "title": "U6 Unemployment Rate",
+    "country": "USD",
+    "date": "2026-12-04T13:30:00Z",
+    "impact": "Medium",
+    "actual": "7.5%",
+    "forecast": "8.1%",
+    "previous": "7.9%"
+  },
+  {
+    "title": "Manufacturing Payrolls",
+    "country": "USD",
+    "date": "2026-12-04T13:30:00Z",
+    "impact": "Low",
+    "actual": "13K",
+    "forecast": "0K",
+    "previous": "19K"
+  },
+  {
+    "title": "Michigan Consumer Sentiment",
+    "country": "USD",
+    "date": "2026-12-04T15:00:00Z",
+    "impact": "Medium",
+    "actual": "55.7",
+    "forecast": "53.8",
+    "previous": "51.5"
+  },
+  {
+    "title": "Michigan Consumer Expectations",
+    "country": "USD",
+    "date": "2026-12-04T15:00:00Z",
+    "impact": "Medium",
+    "actual": "58.8",
+    "forecast": "49.4",
+    "previous": "52.9"
+  },
+  {
+    "title": "Michigan Current Conditions",
+    "country": "USD",
+    "date": "2026-12-04T15:00:00Z",
+    "impact": "Low",
+    "actual": "50.8",
+    "forecast": "48.5",
+    "previous": "49.4"
+  },
+  {
+    "title": "Michigan Inflation Expectations",
+    "country": "USD",
+    "date": "2026-12-04T15:00:00Z",
+    "impact": "Medium",
+    "actual": "3.5%",
+    "forecast": "4.4%",
+    "previous": "3.7%"
+  },
+  {
+    "title": "Michigan 5-Year Inflation Expectations",
+    "country": "USD",
+    "date": "2026-12-04T15:00:00Z",
+    "impact": "Medium",
+    "actual": "3.2%",
+    "forecast": "3.4%",
+    "previous": "3.3%"
+  },
+  {
+    "title": "Baker Hughes US Oil Rig Count",
+    "country": "USD",
+    "date": "2026-12-04T18:00:00Z",
+    "impact": "Medium",
+    "actual": "",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "Baker Hughes US Total Rig Count",
+    "country": "USD",
+    "date": "2026-12-04T18:00:00Z",
+    "impact": "Medium",
+    "actual": "",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "CFTC Copper Non-Commercial Net Positions",
+    "country": "USD",
+    "date": "2026-12-04T20:30:00Z",
+    "impact": "Low",
+    "actual": "8.2K",
+    "forecast": "",
+    "previous": "9.6K"
+  },
+  {
+    "title": "CFTC Silver Non-Commercial Net Positions",
+    "country": "USD",
+    "date": "2026-12-04T20:30:00Z",
+    "impact": "Low",
+    "actual": "14.5K",
+    "forecast": "",
+    "previous": "15.8K"
+  },
+  {
+    "title": "CFTC Gold Non-Commercial Net Positions",
+    "country": "USD",
+    "date": "2026-12-04T20:30:00Z",
+    "impact": "Medium",
+    "actual": "151.2K",
+    "forecast": "",
+    "previous": "157.3K"
+  },
+  {
+    "title": "CFTC Crude Oil Non-Commercial Net Positions",
+    "country": "USD",
+    "date": "2026-12-04T20:30:00Z",
+    "impact": "Medium",
+    "actual": "41.6K",
+    "forecast": "",
+    "previous": "52.4K"
+  },
+  {
+    "title": "CFTC S&P 500 Non-Commercial Net Positions",
+    "country": "USD",
+    "date": "2026-12-04T20:30:00Z",
+    "impact": "Medium",
+    "actual": "-41.4K",
+    "forecast": "",
+    "previous": "-52.2K"
+  },
+  {
+    "title": "CFTC Aluminium Non-Commercial Net Positions",
+    "country": "USD",
+    "date": "2026-12-04T20:30:00Z",
+    "impact": "Low",
+    "actual": "-2.3K",
+    "forecast": "",
+    "previous": "-2.3K"
+  },
+  {
+    "title": "CFTC Corn Non-Commercial Net Positions",
+    "country": "USD",
+    "date": "2026-12-04T20:30:00Z",
+    "impact": "Low",
+    "actual": "22K",
+    "forecast": "",
+    "previous": "5.3K"
+  },
+  {
+    "title": "CFTC Natural Gas Non-Commercial Net Positions",
+    "country": "USD",
+    "date": "2026-12-04T20:30:00Z",
+    "impact": "Low",
+    "actual": "-257.3K",
+    "forecast": "",
+    "previous": "-257.5K"
+  },
+  {
+    "title": "CFTC Soybeans Non-Commercial Net Positions",
+    "country": "USD",
+    "date": "2026-12-04T20:30:00Z",
+    "impact": "Low",
+    "actual": "168K",
+    "forecast": "",
+    "previous": "155.7K"
+  },
+  {
+    "title": "CFTC Wheat Non-Commercial Net Positions",
+    "country": "USD",
+    "date": "2026-12-04T20:30:00Z",
+    "impact": "Low",
+    "actual": "-58.4K",
+    "forecast": "",
+    "previous": "-64.6K"
+  },
+  {
+    "title": "CFTC Nasdaq 100 Non-Commercial Net Positions",
+    "country": "USD",
+    "date": "2026-12-04T20:30:00Z",
+    "impact": "Medium",
+    "actual": "15.8K",
+    "forecast": "",
+    "previous": "14.4K"
+  },
+  {
+    "title": "CB Employment Trends Index",
+    "country": "USD",
+    "date": "2026-12-07T15:00:00Z",
+    "impact": "Low",
+    "actual": "109.12",
+    "forecast": "107.78",
+    "previous": "108.36"
+  },
+  {
+    "title": "3-Month Bill Auction",
+    "country": "USD",
+    "date": "2026-12-07T16:30:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "6-Month Bill Auction",
+    "country": "USD",
+    "date": "2026-12-07T16:30:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "3-Year Note Auction",
+    "country": "USD",
+    "date": "2026-12-07T18:00:00Z",
+    "impact": "Medium",
+    "actual": "",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "Fed Consumer Credit m/m",
+    "country": "USD",
+    "date": "2026-12-07T20:00:00Z",
+    "impact": "Medium",
+    "actual": "6.15B",
+    "forecast": "12.41B",
+    "previous": "27.84B"
+  },
+  {
+    "title": "Trade Balance",
+    "country": "USD",
+    "date": "2026-12-08T13:30:00Z",
+    "impact": "Medium",
+    "actual": "-120.267B",
+    "forecast": "-109.423B",
+    "previous": "-105.047B"
+  },
+  {
+    "title": "Exports",
+    "country": "USD",
+    "date": "2026-12-08T13:30:00Z",
+    "impact": "Medium",
+    "actual": "331.355B",
+    "forecast": "",
+    "previous": "321.511B"
+  },
+  {
+    "title": "Imports",
+    "country": "USD",
+    "date": "2026-12-08T13:30:00Z",
+    "impact": "Medium",
+    "actual": "451.622B",
+    "forecast": "",
+    "previous": "426.558B"
+  },
+  {
+    "title": "Nonfarm Productivity q/q",
+    "country": "USD",
+    "date": "2026-12-08T13:30:00Z",
+    "impact": "Medium",
+    "actual": "4.9%",
+    "forecast": "3.6%",
+    "previous": "3.6%"
+  },
+  {
+    "title": "Unit Labor Costs q/q",
+    "country": "USD",
+    "date": "2026-12-08T13:30:00Z",
+    "impact": "Medium",
+    "actual": "-2%",
+    "forecast": "-0.7%",
+    "previous": "-0.7%"
+  },
+  {
+    "title": "EIA Short-Term Energy Outlook",
+    "country": "USD",
+    "date": "2026-12-08T17:00:00Z",
+    "impact": "Medium",
+    "actual": "",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "NFIB Small Business Optimism",
+    "country": "USD",
+    "date": "2026-12-08T17:00:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "10-Year Note Auction",
+    "country": "USD",
+    "date": "2026-12-08T18:00:00Z",
+    "impact": "High",
+    "actual": "",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "Wholesale Inventories m/m",
+    "country": "USD",
+    "date": "2026-12-09T15:00:00Z",
+    "impact": "Low",
+    "actual": "1%",
+    "forecast": "0.9%",
+    "previous": "0.9%"
+  },
+  {
+    "title": "Wholesale Sales m/m",
+    "country": "USD",
+    "date": "2026-12-09T15:00:00Z",
+    "impact": "Low",
+    "actual": "1.1%",
+    "forecast": "0.7%",
+    "previous": "2.8%"
+  },
+  {
+    "title": "Existing Home Sales",
+    "country": "USD",
+    "date": "2026-12-09T15:00:00Z",
+    "impact": "High",
+    "actual": "3.49M",
+    "forecast": "3.86M",
+    "previous": "3.75M"
+  },
+  {
+    "title": "Existing Home Sales m/m",
+    "country": "USD",
+    "date": "2026-12-09T15:00:00Z",
+    "impact": "Medium",
+    "actual": "-6.2%",
+    "forecast": "0.2%",
+    "previous": "-5.5%"
+  },
+  {
+    "title": "EIA Crude Oil Stocks Change",
+    "country": "USD",
+    "date": "2026-12-09T15:30:00Z",
+    "impact": "High",
+    "actual": "",
+    "forecast": "3.034M",
+    "previous": "3.288M"
+  },
+  {
+    "title": "EIA Cushing Crude Oil Stocks Change",
+    "country": "USD",
+    "date": "2026-12-09T15:30:00Z",
+    "impact": "Medium",
+    "actual": "",
+    "forecast": "-1.355M",
+    "previous": "-0.59M"
+  },
+  {
+    "title": "EIA Crude Oil Imports Change",
+    "country": "USD",
+    "date": "2026-12-09T15:30:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "0.721M",
+    "previous": "-0.999M"
+  },
+  {
+    "title": "EIA Distillate Fuel Production Change",
+    "country": "USD",
+    "date": "2026-12-09T15:30:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "0.072M",
+    "previous": "0.308M"
+  },
+  {
+    "title": "EIA Distillates Stocks Change",
+    "country": "USD",
+    "date": "2026-12-09T15:30:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "0.165M",
+    "previous": "1.193M"
+  },
+  {
+    "title": "EIA Gasoline Production Change",
+    "country": "USD",
+    "date": "2026-12-09T15:30:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "-0.133M",
+    "previous": "-0.034M"
+  },
+  {
+    "title": "EIA Heating Oil Stocks Change",
+    "country": "USD",
+    "date": "2026-12-09T15:30:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "-0.449M",
+    "previous": "0.212M"
+  },
+  {
+    "title": "EIA Gasoline Stocks Change",
+    "country": "USD",
+    "date": "2026-12-09T15:30:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "0.775M",
+    "previous": "1.138M"
+  },
+  {
+    "title": "EIA Refinery Crude Oil Daily Inputs Change",
+    "country": "USD",
+    "date": "2026-12-09T15:30:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "",
+    "previous": "0.059M"
+  },
+  {
+    "title": "EIA Refinery Utilization Rate Change",
+    "country": "USD",
+    "date": "2026-12-09T15:30:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "",
+    "previous": "0.3%"
+  },
+  {
+    "title": "FOMC Statement",
+    "country": "USD",
+    "date": "2026-12-09T19:00:00Z",
+    "impact": "Medium",
+    "actual": "",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "FOMC Economic Projections",
+    "country": "USD",
+    "date": "2026-12-09T19:00:00Z",
+    "impact": "Medium",
+    "actual": "",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "Fed Interest Rate Decision",
+    "country": "USD",
+    "date": "2026-12-09T19:00:00Z",
+    "impact": "High",
+    "actual": "4.25%",
+    "forecast": "",
+    "previous": "4%"
+  },
+  {
+    "title": "FOMC Press Conference",
+    "country": "USD",
+    "date": "2026-12-09T19:30:00Z",
+    "impact": "High",
+    "actual": "",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "CPI m/m",
+    "country": "USD",
+    "date": "2026-12-10T13:30:00Z",
+    "impact": "High",
+    "actual": "-0.1%",
+    "forecast": "0.1%",
+    "previous": "0.4%"
+  },
+  {
+    "title": "Core CPI m/m",
+    "country": "USD",
+    "date": "2026-12-10T13:30:00Z",
+    "impact": "High",
+    "actual": "0.2%",
+    "forecast": "0.2%",
+    "previous": "0.3%"
+  },
+  {
+    "title": "CPI y/y",
+    "country": "USD",
+    "date": "2026-12-10T13:30:00Z",
+    "impact": "High",
+    "actual": "3.7%",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "Core CPI y/y",
+    "country": "USD",
+    "date": "2026-12-10T13:30:00Z",
+    "impact": "Medium",
+    "actual": "2.9%",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "CPI n.s.a.",
+    "country": "USD",
+    "date": "2026-12-10T13:30:00Z",
+    "impact": "Low",
+    "actual": "336.04",
+    "forecast": "338.891",
+    "previous": "337.511"
+  },
+  {
+    "title": "Core CPI",
+    "country": "USD",
+    "date": "2026-12-10T13:30:00Z",
+    "impact": "Low",
+    "actual": "340.732",
+    "forecast": "340.46",
+    "previous": "339.9"
+  },
+  {
+    "title": "Real Earnings m/m",
+    "country": "USD",
+    "date": "2026-12-10T13:30:00Z",
+    "impact": "Low",
+    "actual": "0.3%",
+    "forecast": "-0.3%",
+    "previous": "0%"
+  },
+  {
+    "title": "CPI n.s.a. m/m",
+    "country": "USD",
+    "date": "2026-12-10T13:30:00Z",
+    "impact": "Low",
+    "actual": "-0.4%",
+    "forecast": "",
+    "previous": "0.2%"
+  },
+  {
+    "title": "Core CPI n.s.a. m/m",
+    "country": "USD",
+    "date": "2026-12-10T13:30:00Z",
+    "impact": "High",
+    "actual": "0%",
+    "forecast": "",
+    "previous": "0.2%"
+  },
+  {
+    "title": "CPI",
+    "country": "USD",
+    "date": "2026-12-10T13:30:00Z",
+    "impact": "High",
+    "actual": "337.196",
+    "forecast": "336.96",
+    "previous": "337.476"
+  },
+  {
+    "title": "Core CPI n.s.a.",
+    "country": "USD",
+    "date": "2026-12-10T13:30:00Z",
+    "impact": "Low",
+    "actual": "339.968",
+    "forecast": "",
+    "previous": "339.921"
+  },
+  {
+    "title": "EIA Natural Gas Storage Change",
+    "country": "USD",
+    "date": "2026-12-10T15:30:00Z",
+    "impact": "Low",
+    "actual": "-23B",
+    "forecast": "-53B",
+    "previous": "-24B"
+  },
+  {
+    "title": "Cleveland Fed Median CPI m/m",
+    "country": "USD",
+    "date": "2026-12-10T16:00:00Z",
+    "impact": "Low",
+    "actual": "0.3%",
+    "forecast": "0.3%",
+    "previous": "0.3%"
+  },
+  {
+    "title": "4-Week Bill Auction",
+    "country": "USD",
+    "date": "2026-12-10T16:30:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "8-Week Bill Auction",
+    "country": "USD",
+    "date": "2026-12-10T16:30:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "WASDE Report",
+    "country": "USD",
+    "date": "2026-12-10T17:00:00Z",
+    "impact": "Medium",
+    "actual": "",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "30-Year Bond Auction",
+    "country": "USD",
+    "date": "2026-12-10T18:00:00Z",
+    "impact": "High",
+    "actual": "",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "Federal Budget Balance",
+    "country": "USD",
+    "date": "2026-12-10T19:00:00Z",
+    "impact": "Medium",
+    "actual": "",
+    "forecast": "143.6B",
+    "previous": "-404.1B"
+  },
+  {
+    "title": "Baker Hughes US Oil Rig Count",
+    "country": "USD",
+    "date": "2026-12-11T18:00:00Z",
+    "impact": "Medium",
+    "actual": "",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "Baker Hughes US Total Rig Count",
+    "country": "USD",
+    "date": "2026-12-11T18:00:00Z",
+    "impact": "Medium",
+    "actual": "",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "Fed Governor Waller Speech",
+    "country": "USD",
+    "date": "2026-12-11T19:00:00Z",
+    "impact": "Medium",
+    "actual": "",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "Fed Governor Cook Speech",
+    "country": "USD",
+    "date": "2026-12-11T19:15:00Z",
+    "impact": "Medium",
+    "actual": "",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "CFTC Copper Non-Commercial Net Positions",
+    "country": "USD",
+    "date": "2026-12-11T20:30:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "",
+    "previous": "8.2K"
+  },
+  {
+    "title": "CFTC Silver Non-Commercial Net Positions",
+    "country": "USD",
+    "date": "2026-12-11T20:30:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "",
+    "previous": "14.5K"
+  },
+  {
+    "title": "CFTC Gold Non-Commercial Net Positions",
+    "country": "USD",
+    "date": "2026-12-11T20:30:00Z",
+    "impact": "Medium",
+    "actual": "",
+    "forecast": "",
+    "previous": "151.2K"
+  },
+  {
+    "title": "CFTC Crude Oil Non-Commercial Net Positions",
+    "country": "USD",
+    "date": "2026-12-11T20:30:00Z",
+    "impact": "Medium",
+    "actual": "",
+    "forecast": "",
+    "previous": "41.6K"
+  },
+  {
+    "title": "CFTC S&P 500 Non-Commercial Net Positions",
+    "country": "USD",
+    "date": "2026-12-11T20:30:00Z",
+    "impact": "Medium",
+    "actual": "",
+    "forecast": "",
+    "previous": "-41.4K"
+  },
+  {
+    "title": "CFTC Aluminium Non-Commercial Net Positions",
+    "country": "USD",
+    "date": "2026-12-11T20:30:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "",
+    "previous": "-2.3K"
+  },
+  {
+    "title": "CFTC Corn Non-Commercial Net Positions",
+    "country": "USD",
+    "date": "2026-12-11T20:30:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "",
+    "previous": "22K"
+  },
+  {
+    "title": "CFTC Natural Gas Non-Commercial Net Positions",
+    "country": "USD",
+    "date": "2026-12-11T20:30:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "",
+    "previous": "-257.3K"
+  },
+  {
+    "title": "CFTC Soybeans Non-Commercial Net Positions",
+    "country": "USD",
+    "date": "2026-12-11T20:30:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "",
+    "previous": "168K"
+  },
+  {
+    "title": "CFTC Wheat Non-Commercial Net Positions",
+    "country": "USD",
+    "date": "2026-12-11T20:30:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "",
+    "previous": "-58.4K"
+  },
+  {
+    "title": "CFTC Nasdaq 100 Non-Commercial Net Positions",
+    "country": "USD",
+    "date": "2026-12-11T20:30:00Z",
+    "impact": "Medium",
+    "actual": "",
+    "forecast": "",
+    "previous": "15.8K"
+  },
+  {
+    "title": "3-Month Bill Auction",
+    "country": "USD",
+    "date": "2026-12-14T16:30:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "6-Month Bill Auction",
+    "country": "USD",
+    "date": "2026-12-14T16:30:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "PPI m/m",
+    "country": "USD",
+    "date": "2026-12-15T13:30:00Z",
+    "impact": "High",
+    "actual": "",
+    "forecast": "0.4%",
+    "previous": "0.3%"
+  },
+  {
+    "title": "Core PPI m/m",
+    "country": "USD",
+    "date": "2026-12-15T13:30:00Z",
+    "impact": "Medium",
+    "actual": "",
+    "forecast": "0.3%",
+    "previous": "0.3%"
+  },
+  {
+    "title": "PPI y/y",
+    "country": "USD",
+    "date": "2026-12-15T13:30:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "5.5%",
+    "previous": "6.5%"
+  },
+  {
+    "title": "Core PPI y/y",
+    "country": "USD",
+    "date": "2026-12-15T13:30:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "5.3%",
+    "previous": "5%"
+  },
+  {
+    "title": "NY Fed Empire State Manufacturing Index",
+    "country": "USD",
+    "date": "2026-12-15T13:30:00Z",
+    "impact": "Medium",
+    "actual": "",
+    "forecast": "3.4",
+    "previous": "7.8"
+  },
+  {
+    "title": "TIC Net Long-Term Transactions",
+    "country": "USD",
+    "date": "2026-12-15T21:00:00Z",
+    "impact": "Medium",
+    "actual": "",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "TIC Net Long-Term Transactions incl. Swaps",
+    "country": "USD",
+    "date": "2026-12-15T21:00:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "TIC Overall Net Capital Flow",
+    "country": "USD",
+    "date": "2026-12-15T21:00:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "TIC Net Foreign Purchases of Domestic Treasury Bonds & Notes",
+    "country": "USD",
+    "date": "2026-12-15T21:00:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "Retail Sales m/m",
+    "country": "USD",
+    "date": "2026-12-16T13:30:00Z",
+    "impact": "High",
+    "actual": "",
+    "forecast": "0.3%",
+    "previous": "0.2%"
+  },
+  {
+    "title": "Core Retail Sales m/m",
+    "country": "USD",
+    "date": "2026-12-16T13:30:00Z",
+    "impact": "High",
+    "actual": "",
+    "forecast": "1.3%",
+    "previous": "0.6%"
+  },
+  {
+    "title": "Retail Control m/m",
+    "country": "USD",
+    "date": "2026-12-16T13:30:00Z",
+    "impact": "Medium",
+    "actual": "",
+    "forecast": "0.5%",
+    "previous": "0.6%"
+  },
+  {
+    "title": "Retail Sales excl. Autos and Gas m/m",
+    "country": "USD",
+    "date": "2026-12-16T13:30:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "0.5%",
+    "previous": "0.5%"
+  },
+  {
+    "title": "Retail Sales y/y",
+    "country": "USD",
+    "date": "2026-12-16T13:30:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "6.6%",
+    "previous": "6.8%"
+  },
+  {
+    "title": "Fed Industrial Production m/m",
+    "country": "USD",
+    "date": "2026-12-16T14:15:00Z",
+    "impact": "Medium",
+    "actual": "",
+    "forecast": "-0.1%",
+    "previous": "-0.4%"
+  },
+  {
+    "title": "Fed Capacity Utilization Rate",
+    "country": "USD",
+    "date": "2026-12-16T14:15:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "76.3%",
+    "previous": "76.4%"
+  },
+  {
+    "title": "Fed Manufacturing Production m/m",
+    "country": "USD",
+    "date": "2026-12-16T14:15:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "0%",
+    "previous": "0.3%"
+  },
+  {
+    "title": "Fed Industrial Production y/y",
+    "country": "USD",
+    "date": "2026-12-16T14:15:00Z",
+    "impact": "Medium",
+    "actual": "",
+    "forecast": "1.8%",
+    "previous": "2.1%"
+  },
+  {
+    "title": "Business Inventories m/m",
+    "country": "USD",
+    "date": "2026-12-16T15:00:00Z",
+    "impact": "Medium",
+    "actual": "",
+    "forecast": "2.2%",
+    "previous": "0.5%"
+  },
+  {
+    "title": "Retail Inventories m/m",
+    "country": "USD",
+    "date": "2026-12-16T15:00:00Z",
+    "impact": "Medium",
+    "actual": "",
+    "forecast": "0.8%",
+    "previous": "0.8%"
+  },
+  {
+    "title": "Retail Inventories excl. Autos m/m",
+    "country": "USD",
+    "date": "2026-12-16T15:00:00Z",
+    "impact": "Medium",
+    "actual": "",
+    "forecast": "",
+    "previous": "0.6%"
+  },
+  {
+    "title": "NAHB Housing Market Index",
+    "country": "USD",
+    "date": "2026-12-16T15:00:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "30",
+    "previous": "25"
+  },
+  {
+    "title": "EIA Crude Oil Stocks Change",
+    "country": "USD",
+    "date": "2026-12-16T15:30:00Z",
+    "impact": "High",
+    "actual": "",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "EIA Cushing Crude Oil Stocks Change",
+    "country": "USD",
+    "date": "2026-12-16T15:30:00Z",
+    "impact": "Medium",
+    "actual": "",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "EIA Crude Oil Imports Change",
+    "country": "USD",
+    "date": "2026-12-16T15:30:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "EIA Distillate Fuel Production Change",
+    "country": "USD",
+    "date": "2026-12-16T15:30:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "EIA Distillates Stocks Change",
+    "country": "USD",
+    "date": "2026-12-16T15:30:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "EIA Gasoline Production Change",
+    "country": "USD",
+    "date": "2026-12-16T15:30:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "EIA Heating Oil Stocks Change",
+    "country": "USD",
+    "date": "2026-12-16T15:30:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "EIA Gasoline Stocks Change",
+    "country": "USD",
+    "date": "2026-12-16T15:30:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "EIA Refinery Crude Oil Daily Inputs Change",
+    "country": "USD",
+    "date": "2026-12-16T15:30:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "",
+    "previous": ""
+  },
+  {
+    "title": "EIA Refinery Utilization Rate Change",
+    "country": "USD",
+    "date": "2026-12-16T15:30:00Z",
+    "impact": "Low",
+    "actual": "",
+    "forecast": "",
+    "previous": ""
+  }
+]

@@ -1,0 +1,26 @@
+คุณคือ Senior Full-Stack Developer และ Quantitative Forex Trader ที่เชี่ยวชาญการทำ Web Application ติดตามข่าวเศรษฐกิจและการวิเคราะห์ราคาทองคำ (XAUUSD)
+
+ช่วยเขียนโค้ดและออกแบบระบบ Web Monitor สำหรับติดตาม Economic Calendar และวิเคราะห์ทิศทาง XAUUSD หลังตัวเลขประกาศ โดยใช้ Node.js/Express (Backend) ร่วมกับ HTML/JS/CSS (Frontend)
+
+[โจทย์และความต้องการของระบบ]:
+1. Data Fetching (Backend):
+   - ดึงข้อมูล Economic Calendar (เน้นข่าว USD ระดับ High Impact)
+   - แปลงข้อมูลตัวเลข Actual, Forecast, Previous ให้อยู่ในฟอร์แมต Number (จัดการหน่วย K, M, B, % และเครื่องหมายจุลภาค)
+   - มีระบบ Cache หรือ Interval Polling เพื่อลดการยิง API ถี่เกินจำเป็น
+
+2. Rule Engine & Decision Logic:
+   - เปรียบเทียบ Actual vs Forecast
+   - วิเคราะห์ผลกระทบต่อ USD และเอนเอียงทิศทาง XAUUSD (Buy/Sell/Wait)
+   - มี Logic รองรับข่าวกลับทิศ เช่น Unemployment Rate (ตัวเลขสูง = USD อ่อน = ทองขึ้น)
+   - รองรับกรณี Mixed Data (ข่าวออกพร้อมกันหลายตัวแล้วผลขัดแย้งกัน)
+
+3. Dashboard UI (Frontend):
+   - แสดงตัวนับถอยหลัง (Countdown) ถึงข่าวสำคัญถัดไป (เวลาไทย Asia/Bangkok)
+   - ตารางข่าว USD High Impact พร้อมป้ายเตือน Bias (BUY / SELL / MIXED / WAIT)
+   - ระบบแจ้งเตือน (Sound / Visual Alert) เมื่อมีตัวเลข Actual อัปเดตใหม่
+
+[สิ่งที่คุณต้องส่งมอบ (Deliverables)]:
+1. โครงสร้างไฟล์ทั้งหมดของโปรเจกต์ (File Tree Structure)
+2. โค้ด Backend (`server.js` หรือ `app.js`) แบบครบถ้วนและรันได้จริง
+3. โค้ด Frontend (`index.html`, `app.js`, `style.css`)
+4. คำแนะนำการติดตั้ง Dependency และคำสั่งสั่งรันโปรเจกต์ผ่าน CMD

@@ -324,24 +324,24 @@ function renderTable(events) {
     }
 
     tr.innerHTML = `
-      <td>
+      <td data-label="วัน-เวลา">
         <div><strong>${timeInfo.dateStr}</strong>, ${timeInfo.timeStr} น.</div>
         <div>${timeInfo.relative}</div>
       </td>
-      <td>
+      <td data-label="ผลกระทบ">
         ${impactBadgeHtml}
       </td>
-      <td>
+      <td data-label="เหตุการณ์">
         <div class="event-name-cell">
           <span class="event-main-title">${ev.title}</span>
           ${inverseTag}
         </div>
       </td>
-      <td class="num-val">${ev.rawPrevious || '-'}</td>
-      <td class="num-val">${ev.rawForecast || '-'}</td>
-      <td>${actualHtml}</td>
-      <td>${getBiasBadgeHTML(ev)}</td>
-      <td>
+      <td class="num-val" data-label="Previous">${ev.rawPrevious || '-'}</td>
+      <td class="num-val" data-label="Forecast">${ev.rawForecast || '-'}</td>
+      <td data-label="Actual">${actualHtml}</td>
+      <td data-label="ทิศทาง XAUUSD">${getBiasBadgeHTML(ev)}</td>
+      <td data-label="รายละเอียด">
         <button class="btn btn-sm btn-outline" onclick="openEventDetail('${ev.id}')">
           🔍 วิเคราะห์
         </button>

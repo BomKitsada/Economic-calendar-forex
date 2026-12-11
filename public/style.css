@@ -1137,6 +1137,31 @@ body {
     font-size: 13px;
   }
 
+  .main-container {
+    padding: 8px;
+    gap: 12px;
+  }
+
+  .table-section {
+    border-radius: 8px;
+  }
+
+  .table-header-bar {
+    padding: 12px;
+  }
+
+  .table-title {
+    width: 100%;
+  }
+
+  .table-filter-tabs {
+    max-width: 100%;
+  }
+
+  .tab-btn {
+    padding: 6px 8px;
+  }
+
   .audio-banner {
     padding: 8px 12px;
     font-size: 0.8rem;
@@ -1280,9 +1305,68 @@ body {
     padding: 3px 6px;
   }
 
-  /* Table */
-  table th, table td {
-    padding: 8px 6px;
-    font-size: 0.78rem;
+  /* Table -> mobile event cards */
+  .table-responsive {
+    overflow-x: hidden;
+  }
+
+  .data-table,
+  .data-table tbody,
+  .data-table tr,
+  .data-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .data-table thead {
+    display: none;
+  }
+
+  .data-table tbody tr {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 8px 12px;
+    padding: 12px;
+    margin: 8px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background: rgba(15, 21, 35, 0.55);
+  }
+
+  .data-table tbody td {
+    min-width: 0;
+    padding: 0;
+    overflow-wrap: anywhere;
+    border: 0;
+  }
+
+  .data-table tbody td[data-label="วัน-เวลา"],
+  .data-table tbody td[data-label="เหตุการณ์"],
+  .data-table tbody td[data-label="ทิศทาง XAUUSD"],
+  .data-table tbody td[data-label="รายละเอียด"] {
+    grid-column: 1 / -1;
+  }
+
+  .data-table tbody td::before {
+    content: attr(data-label);
+    display: block;
+    margin-bottom: 3px;
+    color: var(--text-muted);
+    font-size: 0.65rem;
+  }
+
+  .data-table tbody td[data-label="วัน-เวลา"]::before,
+  .data-table tbody td[data-label="เหตุการณ์"]::before,
+  .data-table tbody td[data-label="ทิศทาง XAUUSD"]::before,
+  .data-table tbody td[data-label="รายละเอียด"]::before {
+    display: none;
+  }
+
+  .event-main-title {
+    font-size: 0.95rem;
+  }
+
+  .data-table .btn-sm {
+    width: 100%;
   }
 }
